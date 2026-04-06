@@ -1,0 +1,16 @@
+🟢 1. Smart Notes API (Starter)
+💡 Idea:
+
+A backend where users can:
+
+Create notes
+Search notes
+Auto-summarize notes using AI
+🧠 What you learn:
+CRUD APIs
+Request/response models (Pydantic)
+Basic OpenAI integration
+🔥 Features:
+POST /notes
+GET /notes
+POST /summarize
